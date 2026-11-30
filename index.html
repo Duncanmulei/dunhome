@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duncan Mulei – IT support, systems and web development</title>
+<meta name="description" content="Duncan Mulei is a Computer Science graduate in Kenya working in IT support and systems administration, with full-stack web skills. Currently studying cybersecurity.">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--serif:"Gloock",Georgia,"Times New Roman",serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--pad:clamp(1.25rem,6vw,5rem)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{font-family:var(--sans);font-size:1.0625rem;line-height:1.6;background:#14213D;color:#fff}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+nav{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem var(--pad);background:rgba(16,24,39,.72);backdrop-filter:blur(8px);color:#FFF4E6}
+nav b{font-family:var(--serif);font-weight:400;font-size:1.15rem}
+nav div{display:flex;gap:1.4rem;font-size:.95rem}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:560px){nav b{display:none}nav div{width:100%;justify-content:space-between}}
+
+.scene{position:relative;display:flex;align-items:center;min-height:100svh;padding:6rem var(--pad) 4rem;background-size:cover;background-position:right center;background-repeat:no-repeat}
+.col{max-width:36rem}
+@media(max-width:760px){.scene{background-position:75% center}}
+
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05}
+h2{font-size:clamp(2.2rem,5.5vw,3.6rem);margin-bottom:1.6rem}
+h3{font-size:1.5rem;line-height:1.2}
+p+p{margin-top:1rem}
+.lead{font-size:1.25rem;line-height:1.5}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border:2px solid currentColor;border-radius:2px;font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+
+/* hero */
+#top{background-image:linear-gradient(90deg,rgba(255,255,255,.7) 0%,rgba(255,255,255,.35) 45%,rgba(255,255,255,0) 75%),url(images/arch.jpg);color:#101827}
+#top h1{font-size:clamp(3.6rem,13vw,9rem);letter-spacing:-.02em;margin-bottom:1.4rem}
+#top .btn.solid{background:#101827;color:#fff}
+#top .btn.solid:hover{background:#fff;color:#101827}
+#top .btn:not(.solid):hover{background:#101827;color:#fff}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.rise.d1{animation-delay:.15s}.rise.d2{animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+
+/* experience */
+#experience{background-image:linear-gradient(90deg,rgba(88,10,14,.94) 0%,rgba(88,10,14,.8) 50%,rgba(88,10,14,.05) 85%),url(images/colosseum.jpg);color:#FFF4E6}
+.job{padding-left:1.4rem;border-left:2px solid #FFC9A8;margin-bottom:2.2rem;position:relative}
+.job::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:#FFC9A8}
+.job time{display:block;font-size:.95rem;color:#FFC9A8;margin:.2rem 0 .2rem}
+.job .org{font-style:italic;margin-bottom:.6rem}
+ul{padding-left:1.1rem}li{margin-bottom:.35rem}
+
+/* work */
+#work{background-image:linear-gradient(90deg,rgba(8,18,110,.95) 0%,rgba(8,18,110,.82) 55%,rgba(8,18,110,.05) 88%),url(images/parthenon.jpg);color:#fff}
+#work .col{max-width:40rem}
+.proj{padding:1.3rem 0;border-top:1px solid rgba(255,255,255,.35)}
+.proj:last-child{border-bottom:1px solid rgba(255,255,255,.35)}
+.proj h3{color:#F6D989;margin-bottom:.35rem}
+
+/* skills */
+#skills{background-image:linear-gradient(90deg,rgba(36,10,78,.94) 0%,rgba(36,10,78,.8) 55%,rgba(36,10,78,.1) 88%),url(images/aqueduct.jpg);color:#FFF1E6}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.9rem 1.5rem;margin-bottom:2.2rem}
+dt{font-weight:600;color:#F9D5C4}
+dd{margin:0}
+.now{border:2px solid #F9D5C4;padding:1.1rem 1.3rem;border-radius:2px}
+.now h3{margin-bottom:.3rem}
+@media(max-width:560px){dl{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.8rem}}
+
+/* contact */
+#contact{background-image:linear-gradient(90deg,rgba(110,12,64,.9) 0%,rgba(110,12,64,.6) 55%,rgba(110,12,64,0) 85%),url(images/statue.jpg);color:#FFF4F0}
+#contact .btn.solid{background:#FFF4F0;color:#6E0C40}
+#contact .btn.solid:hover{background:transparent;color:#FFF4F0}
+#contact .btn:not(.solid):hover{background:#FFF4F0;color:#6E0C40}
+.edu{margin:0 0 2rem;padding:0;list-style:none}
+.edu li{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px solid rgba(255,244,240,.3)}
+.edu span{opacity:.8;white-space:nowrap}
+footer{margin-top:3rem;font-size:.9rem;opacity:.8}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <b>Duncan Mulei</b>
+  <div><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</nav>
+
+<main>
+<section class="scene" id="top">
+  <div class="col">
+    <h1 class="rise">Duncan Mulei</h1>
+    <p class="lead rise d1">I keep IT systems running and build the web tools around them. Computer Science graduate, based in Kenya, now studying cybersecurity.</p>
+    <div class="btns rise d2">
+      <a class="btn solid" href="#work">See my work</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="experience">
+  <div class="col">
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>IT Support Technician</h3>
+      <time>May 2025 to December 2025</time>
+      <p class="org">Safal MRM Organization, Mabati Technical Training Institute</p>
+      <ul>
+        <li>Supported staff and students with hardware, software and network problems.</li>
+        <li>Repaired desktops, laptops and printers, and installed operating systems and updates.</li>
+        <li>Set up internet connections and LANs with shared printers.</li>
+        <li>Trained students and staff in Word, Excel, PowerPoint and Access.</li>
+        <li>Monitored ICT system performance and recommended improvements.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>IT Support Attachee</h3>
+      <time>May 2024 to August 2024</time>
+      <p class="org">Kibabii University</p>
+      <ul>
+        <li>Supported end users with hardware and software issues.</li>
+        <li>Helped with network maintenance and data backups.</li>
+        <li>Wrote user guides for common troubleshooting cases.</li>
+        <li>Took part in rolling out new IT systems across departments.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="work">
+  <div class="col">
+    <h2>Selected work</h2>
+    <div class="proj">
+      <h3>Car rental management system</h3>
+      <p>My final-year project at Alupe University: a web-based system for running a car rental business, documented from requirements through to results.</p>
+    </div>
+    <div class="proj">
+      <h3>Legacy Cooking Gas</h3>
+      <p>I run this cooking gas distribution business, serving several shops and delivery routes. I built its daily sales, expense and cylinder stock trackers, and keep the files in sync across computers.</p>
+    </div>
+    <div class="proj">
+      <h3>Admission forms generator</h3>
+      <p>A Python script that turned one Word template into 1,001 serialized PDF admission forms for MTTI.</p>
+    </div>
+    <div class="proj">
+      <h3>Church website</h3>
+      <p>A website for AIC church, with a Strapi backend so the team can manage events themselves.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="skills">
+  <div class="col">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Programming</dt><dd>Java, Python, JavaScript, PHP, SQL, HTML and CSS</dd>
+      <dt>Web</dt><dd>React.js, Node.js, REST APIs, database management</dd>
+      <dt>Systems</dt><dd>Linux, Docker, GitHub, LAN setup, hardware troubleshooting</dd>
+      <dt>Office</dt><dd>Microsoft Office, Google Workspace</dd>
+      <dt>Working style</dt><dd>Problem-solving, teamwork, project management, clear communication</dd>
+    </dl>
+    <div class="now">
+      <h3>Learning now</h3>
+      <p>An online cybersecurity course on Coursera, since November 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="contact">
+  <div class="col">
+    <h2>Let’s talk</h2>
+    <p class="lead">Looking for an IT support, systems or web development role in Kenya? Email me or send a WhatsApp message.</p>
+    <div class="btns">
+      <a class="btn solid" href="mailto:duncanmulei1@gmail.com">Email me</a>
+      <a class="btn" href="https://wa.me/254111850913">WhatsApp</a>
+    </div>
+    <h3 style="margin:3rem 0 .8rem">Education</h3>
+    <ul class="edu">
+      <li>BSc. Computer Science, Alupe University <span>2021 to 2025</span></li>
+      <li>Kalulini Boys’ High School <span>2017 to 2021</span></li>
+      <li>Elyon View Academy <span>2009 to 2016</span></li>
+    </ul>
+    <p>Languages: English and Kiswahili, both fluent.</p>
+    <footer>© 2026 Duncan Mulei</footer>
+  </div>
+</section>
+</main>
+
+</body>
+</html>
